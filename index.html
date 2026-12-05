@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="src/shared/ui/base.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Snake</h1>
+        <p>Score <strong id="score">0</strong> · Best <strong id="best">0</strong></p>
+      </header>
+      <canvas id="board" width="500" height="500" aria-label="Snake game board"></canvas>
+      <p id="message" role="status"></p>
+      <p class="hint">Arrows or WASD to steer. Space to start, pause or play again.</p>
+    </main>
+    <!-- Plain scripts, in order, so the page also works when opened straight from disk. -->
+    <script src="src/game/rules.js"></script>
+    <script src="src/screen/draw.js"></script>
+    <script src="src/screen/best-score.js"></script>
+    <script src="src/screen/main.js"></script>
+  </body>
+</html>

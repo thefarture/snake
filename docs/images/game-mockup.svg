@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1720" viewBox="0 0 800 860" font-family="Atkinson Hyperlegible, sans-serif">
+  <rect width="800" height="860" fill="#0e1113"/>
+  <g fill="#f2f4f5">
+    <text x="150" y="60" font-size="30" font-weight="700">Snake</text>
+    <text x="650" y="60" font-size="20" text-anchor="end">Score 7 · Best 21</text>
+  </g>
+  <rect x="150" y="80" width="500" height="500" fill="#171c1f" stroke="#4a555c" stroke-width="3"/>
+  <g fill="#3fb5a3">
+    <rect x="226" y="381" width="23" height="23"/><rect x="251" y="381" width="23" height="23"/>
+    <rect x="276" y="381" width="23" height="23"/><rect x="301" y="381" width="23" height="23"/>
+    <rect x="301" y="356" width="23" height="23"/><rect x="301" y="331" width="23" height="23"/>
+    <rect x="326" y="331" width="23" height="23"/><rect x="351" y="331" width="23" height="23"/>
+    <rect x="376" y="331" width="23" height="23"/>
+  </g>
+  <rect x="401" y="331" width="23" height="23" fill="#8be0d2"/>
+  <rect x="501" y="331" width="23" height="23" fill="#f0a03c"/>
+  <g font-size="20" fill="#aab4ba">
+    <text x="150" y="620">Arrows or WASD to steer.</text>
+    <text x="150" y="650">Space to start, pause or play again.</text>
+  </g>
+  <g font-size="20" fill="#f2f4f5">
+    <rect x="150" y="700" width="23" height="23" fill="#8be0d2"/><text x="190" y="719">Head</text>
+    <rect x="150" y="740" width="23" height="23" fill="#3fb5a3"/><text x="190" y="759">Body: grows by one per food</text>
+    <rect x="150" y="780" width="23" height="23" fill="#f0a03c"/><text x="190" y="799">Food</text>
+  </g>
+</svg>

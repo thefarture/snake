@@ -1,0 +1,63 @@
+/* The look of the page: colour and font tokens first, then the layout. Dark only. */
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("atkinson-hyperlegible-400.woff2") format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("atkinson-hyperlegible-700.woff2") format("woff2");
+  font-weight: 700;
+}
+
+:root {
+  --ground: #0e1113;
+  --panel: #171c1f;
+  --border: #4a555c;
+  --text: #f2f4f5;
+  --quiet: #aab4ba;
+  --snake: #3fb5a3;
+  --snake-head: #8be0d2;
+  --food: #f0a03c;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font:
+    16px/1.5 "Atkinson Hyperlegible",
+    sans-serif;
+}
+main {
+  width: min(500px, 92vw, 68vh);
+  margin: 0 auto;
+  padding: 8px 0;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+}
+header p {
+  margin: 0;
+}
+canvas {
+  display: block;
+  width: 100%;
+  background: var(--panel);
+  border: 2px solid var(--border);
+}
+#message {
+  min-height: 1.5em;
+  margin: 8px 0 0;
+  font-weight: 700;
+}
+.hint {
+  margin: 0;
+  color: var(--quiet);
+}

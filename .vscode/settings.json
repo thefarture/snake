@@ -1,0 +1,20 @@
+{
+  // Markdown (the spec, README, decisions) opens as the rendered preview (Dev Flow Mk IV).
+  // Right-click a tab > "Reopen Editor With..."
+  // > Text Editor to see the raw markdown.
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  },
+  "markdown.preview.fontSize": 16,
+  "markdown.preview.lineHeight": 1.7,
+  "markdown-mermaid.lightModeTheme": "default",
+  "markdown-mermaid.darkModeTheme": "dark",
+
+  // Format with Prettier and fix lint on save, so a commit is never a formatting diff.
+  // Extensions: esbenp.prettier-vscode, dbaeumer.vscode-eslint, bierner.markdown-mermaid.
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }
+}
