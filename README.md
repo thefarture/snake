@@ -45,3 +45,8 @@ flowchart TB
 
 `CONTRIBUTING.md` for the flow, `docs/spec.md` for the spec, `docs/decisions/` for decisions,
 `TODO.md` for the board.
+
+## License
+
+The code is MIT (`LICENSE`). The Atkinson Hyperlegible font, copyright Braille Institute of
+America, is under the SIL Open Font License (`src/shared/ui/OFL.txt`).
