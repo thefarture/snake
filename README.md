@@ -1,6 +1,7 @@
 # Snake
 
 A quick Snake game in the browser. Built with Claude Code.
+Home: https://codeberg.org/thefarture/snake
 
 ## What it does
 

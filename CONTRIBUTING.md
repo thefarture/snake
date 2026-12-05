@@ -5,7 +5,8 @@ Read this, then `README.md`, then `docs/spec.md`.
 ## How we work: Dev Flow Mk IV
 
 - Trunk-based development: small commits straight to `main`, each passing `npm run check`.
-- Conventional Commits: `feat(area): short subject`, then a plain body. Push after every commit.
+- Conventional Commits: `feat(area): short subject`, then a plain body. Push after every commit
+  to Codeberg (`origin`).
 - `TODO.md` is the board. Decisions go in `docs/decisions/`.
 - Prettier and ESLint run on save in VS Code.
 
